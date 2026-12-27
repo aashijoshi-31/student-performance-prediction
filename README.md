@@ -62,6 +62,21 @@ Linear Regression
 
    `python predict.py`
 
+## Project Visualizations
+
+### 1. Student Performance Distribution
+![Student Performance](images/student_performance.png)
+
+### 2. Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 3. Actual vs Predicted Performance
+![Actual vs Predicted](images/actual_vs_predicted.png)
+
+### 4. Feature Coefficients
+![Feature Coefficients](images/feature_coefficients.png)
+
+
 ## Conclusion
 
 This project demonstrates how Machine Learning can be used to analyse student data and predict academic performance using Linear Regression.
